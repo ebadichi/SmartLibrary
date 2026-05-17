@@ -1,0 +1,162 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#F0F2F5"
+    android:layoutDirection="rtl">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="16dp">
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="פאנל ניהול ספרייה"
+            android:textSize="24sp"
+            android:textStyle="bold"
+            android:layout_gravity="center"
+            android:layout_marginBottom="20dp"
+            android:textColor="#2D3436"/>
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="ניהול מנויים"
+            android:textSize="17sp"
+            android:textStyle="bold"
+            android:textColor="#3498DB"
+            android:layout_marginBottom="4dp"/>
+
+        <View
+            android:layout_width="match_parent"
+            android:layout_height="2dp"
+            android:background="#3498DB"
+            android:layout_marginBottom="10dp"/>
+
+        <Button
+            android:id="@+id/btnAddReader"
+            android:layout_width="match_parent"
+            android:layout_height="50dp"
+            android:text="הוספת קורא חדש"
+            android:layout_marginBottom="6dp"
+            android:backgroundTint="#3498DB"/>
+
+        <Button
+            android:id="@+id/btnManageReaders"
+            android:layout_width="match_parent"
+            android:layout_height="50dp"
+            android:text="ניהול קוראים"
+            android:layout_marginBottom="18dp"
+            android:backgroundTint="#3498DB"/>
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="ניהול ספרים"
+            android:textSize="17sp"
+            android:textStyle="bold"
+            android:textColor="#E67E22"
+            android:layout_marginBottom="4dp"/>
+
+        <View
+            android:layout_width="match_parent"
+            android:layout_height="2dp"
+            android:background="#E67E22"
+            android:layout_marginBottom="10dp"/>
+
+        <Button
+            android:id="@+id/btnAddBook"
+            android:layout_width="match_parent"
+            android:layout_height="50dp"
+            android:text="הוספת ספר חדש"
+            android:layout_marginBottom="6dp"
+            android:backgroundTint="#E67E22"/>
+
+        <Button
+            android:id="@+id/btnManageBooks"
+            android:layout_width="match_parent"
+            android:layout_height="50dp"
+            android:text="ניהול ספרים"
+            android:layout_marginBottom="18dp"
+            android:backgroundTint="#E67E22"/>
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="עדכון סכום קנס יומי"
+            android:textSize="17sp"
+            android:textStyle="bold"
+            android:textColor="#27AE60"
+            android:layout_marginBottom="4dp"/>
+
+        <View
+            android:layout_width="match_parent"
+            android:layout_height="2dp"
+            android:background="#27AE60"
+            android:layout_marginBottom="10dp"/>
+
+        <EditText
+            android:id="@+id/etDailyFine"
+            android:layout_width="match_parent"
+            android:layout_height="48dp"
+            android:hint="הזן סכום קנס יומי"
+            android:inputType="numberDecimal"
+            android:background="@android:drawable/editbox_background"
+            android:padding="10dp"
+            android:layout_marginBottom="6dp"/>
+
+        <Button
+            android:id="@+id/btnUpdateFine"
+            android:layout_width="match_parent"
+            android:layout_height="48dp"
+            android:text="עדכן סכום קנס"
+            android:backgroundTint="#27AE60"
+            android:layout_marginBottom="18dp"/>
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="עדכון ימי השאלה"
+            android:textSize="17sp"
+            android:textStyle="bold"
+            android:textColor="#27AE60"
+            android:layout_marginBottom="4dp"/>
+
+        <View
+            android:layout_width="match_parent"
+            android:layout_height="2dp"
+            android:background="#27AE60"
+            android:layout_marginBottom="10dp"/>
+
+        <EditText
+            android:id="@+id/etLoanDays"
+            android:layout_width="match_parent"
+            android:layout_height="48dp"
+            android:hint="הזן מספר ימי השאלה"
+            android:inputType="number"
+            android:background="@android:drawable/editbox_background"
+            android:padding="10dp"
+            android:layout_marginBottom="6dp"/>
+
+        <Button
+            android:id="@+id/btnUpdateLoanDays"
+            android:layout_width="match_parent"
+            android:layout_height="48dp"
+            android:text="עדכן ימי השאלה"
+            android:backgroundTint="#27AE60"
+            android:layout_marginBottom="20dp"/>
+
+        <Button
+            android:id="@+id/btnAdminBack"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="חזרה לתפריט ראשי"
+            android:layout_gravity="center"
+            android:backgroundTint="#636E72"
+            android:layout_marginBottom="10dp"/>
+
+    </LinearLayout>
+</ScrollView>

@@ -1,0 +1,70 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:layout_margin="8dp"
+    android:background="@android:drawable/dialog_holo_light_frame"
+    android:orientation="horizontal"
+    android:padding="12dp"
+    android:gravity="center_vertical"
+    android:layoutDirection="rtl"> <ImageView
+    android:id="@+id/ivBookImage"
+    android:layout_width="80dp"
+    android:layout_height="110dp"
+    android:scaleType="centerCrop"
+    android:layout_marginStart="8dp"
+    android:src="@mipmap/ic_launcher" />
+
+    <LinearLayout
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_weight="1"
+        android:orientation="vertical"
+        android:padding="8dp">
+
+        <TextView
+            android:id="@+id/tvBookTitle"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="שם הספר"
+            android:textSize="18sp"
+            android:textStyle="bold"
+            android:textColor="#2C3E50" />
+
+        <TextView
+            android:id="@+id/tvBookAuthor"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="מחבר"
+            android:textSize="14sp"
+            android:textColor="#34495E" />
+
+        <TextView
+            android:id="@+id/tvBookCategory"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="4dp"
+            android:text="קטגוריה"
+            android:textSize="12sp"
+            android:textColor="#27AE60"
+            android:background="#E8F8F5"
+            android:padding="2dp" />
+
+        <TextView
+            android:id="@+id/tvBookId"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="מזהה: 123"
+            android:textSize="11sp"
+            android:textColor="#7F8C8D" />
+    </LinearLayout>
+
+    <ImageButton
+        android:id="@+id/btnDeleteBook"
+        android:layout_width="40dp"
+        android:layout_height="40dp"
+        android:background="?attr/selectableItemBackground"
+        android:src="@android:drawable/ic_menu_delete"
+        android:contentDescription="מחק" />
+
+</LinearLayout>
